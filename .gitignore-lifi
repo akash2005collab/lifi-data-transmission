@@ -1,0 +1,20 @@
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+
+# Python (if simulation scripts are added)
+__pycache__/
+*.pyc
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
